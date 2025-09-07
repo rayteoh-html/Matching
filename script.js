@@ -1,1 +1,1 @@
-console.log("Humen site loaded");
+console.log("Tenet site loaded");
